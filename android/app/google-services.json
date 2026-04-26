@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "1058359163576",
+    "project_id": "flutter-starter-template-99523",
+    "storage_bucket": "flutter-starter-template-99523.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058359163576:android:220a3835f3beb8da5c924d",
+        "android_client_info": {
+          "package_name": "np.com.naxa.starter_template"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1058359163576-evdrhtgpq5mnqn39jlqcbsol5p17a6mt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "np.com.naxa.starter_template",
+            "certificate_hash": "cd35cb3728202e461806e6fb777dafd949b64b57"
+          }
+        },
+        {
+          "client_id": "1058359163576-egvl42oj91c25oraf0g44m3075s73kut.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiBW1-Qh1cPObGVlJSRX9YQzaGVlc1ZMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1058359163576-egvl42oj91c25oraf0g44m3075s73kut.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1058359163576-769mjlu5k0p76h95i16kvi576brmbs4l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "np.com.naxa.startertemplate"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058359163576:android:5e23158f89a75e095c924d",
+        "android_client_info": {
+          "package_name": "np.com.naxa.starter_template.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1058359163576-egvl42oj91c25oraf0g44m3075s73kut.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiBW1-Qh1cPObGVlJSRX9YQzaGVlc1ZMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1058359163576-egvl42oj91c25oraf0g44m3075s73kut.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1058359163576-769mjlu5k0p76h95i16kvi576brmbs4l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "np.com.naxa.startertemplate"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058359163576:android:fb57bedb0aa5e9d95c924d",
+        "android_client_info": {
+          "package_name": "np.com.naxa.starter_template.staging"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1058359163576-egvl42oj91c25oraf0g44m3075s73kut.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiBW1-Qh1cPObGVlJSRX9YQzaGVlc1ZMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1058359163576-egvl42oj91c25oraf0g44m3075s73kut.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1058359163576-769mjlu5k0p76h95i16kvi576brmbs4l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "np.com.naxa.startertemplate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1058359163576-8q1iqcdo0i8vrb2jtrv9l9mjkjoj8vcs.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1058359163576-8q1iqcdo0i8vrb2jtrv9l9mjkjoj8vcs</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>1058359163576-evdrhtgpq5mnqn39jlqcbsol5p17a6mt.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDEMvd9oGSOriFRWRj99wLM0F_ll0vZH7A</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1058359163576</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>np.com.naxa.startertemplate.dev</string>
+	<key>PROJECT_ID</key>
+	<string>flutter-starter-template-99523</string>
+	<key>STORAGE_BUCKET</key>
+	<string>flutter-starter-template-99523.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1058359163576:ios:acdb4147448d20115c924d</string>
+</dict>
+</plist>
